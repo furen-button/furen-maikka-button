@@ -1,4 +1,3 @@
-/* eslint-env node */
 /**
  * src/ を簡易サーバで配信し、Playwright で PC / スマホ幅のスクリーンショットを撮るスクリプト。
  * UI 改修の Before/After 比較やリグレッション確認に使う。
