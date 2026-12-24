@@ -12,7 +12,9 @@
   },
   "devDependencies": {
     "@duckdb/node-api": "^2.0.0-r.1",
+    "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "http-server": "^14.1.1",
     "playwright": "^1.66.0"
   }

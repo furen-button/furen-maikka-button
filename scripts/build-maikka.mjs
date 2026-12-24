@@ -1,4 +1,3 @@
-/* eslint-env node */
 /**
  * yt-comment-archiver のライブチャット Parquet から「まいっか」の再生位置を集計し、
  * src/data/maikka.json を生成するスクリプト。
