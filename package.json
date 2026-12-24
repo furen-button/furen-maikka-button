@@ -11,8 +11,8 @@
     "screenshot": "node scripts/screenshot.mjs"
   },
   "devDependencies": {
-    "@duckdb/node-api": "^1.5.5-r.5",
-    "eslint": "^7.32.0",
+    "@duckdb/node-api": "^2.0.0-r.1",
+    "eslint": "^10.17.0",
     "http-server": "^14.1.1",
     "playwright": "^1.66.0"
   }
