@@ -16,6 +16,6 @@
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "http-server": "^14.1.1",
-    "playwright": "^1.66.0"
+    "playwright": "^1.66.1"
   }
 }
